@@ -38,7 +38,7 @@ gem "bootsnap", require: false
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
   gem "debug", platforms: %i[ mri windows ], require: "debug/prelude"
-  gem "pg", "1.3.5"
+  gem "pg", "1.6.2"
   # gem "sqlite3", "1.4.2"
 
   # gem "debug", "1.5.0", platforms: %i[ mri mingw x64_mingw ]
